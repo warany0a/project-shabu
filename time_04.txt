@@ -1,0 +1,10 @@
+A1=six
+A2=free
+A3=free
+A4=free
+A5=free
+A6=free
+A7=ฟิล์ม
+A8=free
+A9=free
+A10=free

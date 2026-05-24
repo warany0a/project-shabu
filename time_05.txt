@@ -1,0 +1,10 @@
+A1=free
+A2=free
+A3=wee
+A4=กิต
+A5=free
+A6=free
+A7=free
+A8=หญิง
+A9=wee
+A10=หยก

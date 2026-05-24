@@ -1,0 +1,10 @@
+A1=เอล
+A2=cat
+A3=free
+A4=free
+A5=free
+A6=free
+A7=free
+A8=free
+A9=free
+A10=tem

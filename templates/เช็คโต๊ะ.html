@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>เช็คโต๊ะชาบู 🍲</h1>
+
+    <form action="/เช็คโต๊ะ" method="POST">
+        <label>เลือกรอบเวลา</label>
+        <select name="รอบเวลา">
+            <option value="1">รอบ 1 (11:00)</option>
+            <option value="2">รอบ 2 (12:00)</option>
+            <option value="3">รอบ 3 (13:00)</option>
+            <option value="4">รอบ 4 (14:00)</option>
+            <option value="5">รอบ 5 (15:00)</option>
+            <option value="6">รอบ 6 (16:00)</option>
+            <option value="7">รอบ 7 (17:00)</option>
+            <option value="8">รอบ 8 (18:00)</option>
+        </select>
+        <button type="submit">เช็คโต๊ะ</button>
+    </form>
+
+    {% if รอบเวลา %}
+        {% if โต๊ะจอง %}
+        <h2>โต๊ะที่ถูกจองในรอบนี้</h2>
+        <table border="1">
+            <tr>
+                <th>หมายเลขโต๊ะ</th>
+                <th>ชื่อผู้จอง</th>
+            </tr>
+            {% for รายการ in โต๊ะจอง %}
+            <tr>
+                <td>{{ รายการ.โต๊ะ }}</td>
+                <td>{{ รายการ.ชื่อ }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% else %}
+        <p>ยังไม่มีการจองในรอบนี้</p>
+        {% endif %}
+    {% endif %}
+
+    <br>
+    <a href="/">กลับหน้าแรก</a>
+</body>
+</html>

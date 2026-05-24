@@ -1,0 +1,10 @@
+A1=free
+A2=free
+A3=free
+A4=ฟ้าใส
+A5=ray
+A6=ฟิล์ม
+A7=omm
+A8=free
+A9=free
+A10=ชุติกาญจน์
